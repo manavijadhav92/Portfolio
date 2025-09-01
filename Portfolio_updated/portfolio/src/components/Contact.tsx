@@ -36,8 +36,6 @@ const Contact = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Here you would typically handle the form submission
-    // For now, we'll just show a success message
     setSnackbar({
       open: true,
       message: 'Message sent successfully!',
@@ -113,14 +111,14 @@ const Contact = () => {
                   <Button
                     variant="contained"
                     startIcon={<EmailIcon />}
-                    href="mailto:your.email@example.com"
+                    href="mailto:manavijd26@gmail.com"
                   >
                     Email
                   </Button>
                   <Button
                     variant="contained"
                     startIcon={<LinkedInIcon />}
-                    href="https://linkedin.com/in/yourusername"
+                    href="https://www.linkedin.com/in/manavi-jadhav-92117a290/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -129,7 +127,7 @@ const Contact = () => {
                   <Button
                     variant="contained"
                     startIcon={<GitHubIcon />}
-                    href="https://github.com/yourusername"
+                    href="https://github.com/yourusername" // replace with your real GitHub URL
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -218,4 +216,4 @@ const Contact = () => {
   );
 };
 
-export default Contact; 
+export default Contact;

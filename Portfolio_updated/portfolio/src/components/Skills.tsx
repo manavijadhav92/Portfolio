@@ -4,8 +4,8 @@ import { motion } from 'framer-motion';
 
 const skills = [
   { name: 'React', level: 90, color: '#6C63FF' },
-  { name: 'JavaScript', level: 85, color: '#FF6584' },
-  { name: 'TypeScript', level: 80, color: '#00B894' },
+  { name: 'JavaScript', level: 70, color: '#FF6584' },
+  { name: 'Java', level: 60, color: '#00B894' },
   { name: 'Node.js', level: 85, color: '#0984E3' },
   { name: 'HTML/CSS', level: 90, color: '#FDCB6E' },
   { name: 'SQL', level: 75, color: '#D63031' },

@@ -169,7 +169,7 @@ const Hero = () => {
                   left: -10,
                   right: -10,
                   bottom: -10,
-                  borderRadius: '50%',
+                  borderRadius: '100%',
                   background: 'linear-gradient(45deg, #6C63FF 0%, #FF6584 100%)',
                   zIndex: -1,
                   opacity: 0.2,

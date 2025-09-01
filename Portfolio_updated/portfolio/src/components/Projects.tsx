@@ -16,32 +16,32 @@ import LaunchIcon from '@mui/icons-material/Launch';
 
 const projects = [
   {
-    title: 'E-Commerce Platform',
+    title: 'E-Nursery Plant Shope',
     description:
-      'A full-stack e-commerce platform built with React, Node.js, and MongoDB. Features include user authentication, product management, shopping cart, and payment integration.',
+      "E-Nursery Plant Shopee: A desktop-based plant shopping system built with Python's Tkinter and MySQL, featuring user login, plant catalog, order management, and admin controls.",
     image: 'https://source.unsplash.com/random/800x600?ecommerce',
-    technologies: ['React', 'Node.js', 'MongoDB', 'Express'],
+    technologies: ['TKinter', 'Mysql', 'Python'],
     github: 'https://github.com/yourusername/ecommerce',
     live: 'https://ecommerce-demo.com',
     color: '#6C63FF',
   },
   {
-    title: 'Task Management App',
+    title: 'Time Table Generator',
     description:
-      'A collaborative task management application with real-time updates, task assignment, and progress tracking. Built with React and Firebase.',
+      'Time Table Generator: An automated scheduling system built with HTML, CSS, Javascript and MySQL to generate conflict-free class timetables based on teacher and subject availability.',
     image: 'https://source.unsplash.com/random/800x600?task',
-    technologies: ['React', 'Firebase', 'Material-UI'],
+    technologies: ['HTML','CSS','Javascript', 'MySQL'],
     github: 'https://github.com/yourusername/task-manager',
     live: 'https://task-manager-demo.com',
     color: '#FF6584',
   },
   {
-    title: 'Weather Dashboard',
+    title: 'Alumni Portal',
     description:
-      'A weather dashboard that displays current weather conditions and forecasts for multiple locations. Integrates with OpenWeather API.',
-    image: 'https://source.unsplash.com/random/800x600?weather',
-    technologies: ['React', 'TypeScript', 'OpenWeather API'],
-    github: 'https://github.com/yourusername/weather-dashboard',
+      'Alumni Portal: A web-based platform built with React and MongoDB, integrated with spaCy and cosine similarity for intelligent alumni matching and profile-based recommendations.',
+    image: 'https://source.unsplash.com/random/800x600?alumni',
+    technologies: ['React', 'Fast-API', 'MongoDB', 'AI - Models'],
+    github: 'https://github.com/yourusername/alumni-portal',
     live: 'https://weather-dashboard-demo.com',
     color: '#00B894',
   },
